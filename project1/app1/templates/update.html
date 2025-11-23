@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <!-- https://cdnjs.com/libraries/twitter-bootstrap/5.0.0-beta1 -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.0.0-beta1/css/bootstrap.min.css"
+    />
+
+    <!-- Icons: https://getbootstrap.com/docs/5.0/extend/icons/ -->
+    <!-- https://cdnjs.com/libraries/font-awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css"
+    />
+
+
+    <title>Update</title>
+
+</head>
+<body class="d-flex align-items-center justify-content-center ">
+    <form action="" method="post">
+        {% csrf_token %}  
+        <label for="" class="form-label">Name:</label>
+        <input type="text" class="form-control" name="name"value="{{employee.name}}">
+         <label for="" class="form-label">Salary:</label>
+        <input type="number" class="form-control" name="salary"value="{{employee.salary}}">
+         <label for="" class="form-label">Desigantion:</label>
+        <input type="text" class="form-control"  name="designation"value="{{employee.designation}}">
+         <label for="" class="form-label">Email:</label>
+        <input type="email" class="form-control" name="email"value="{{employee.email}}">
+         <label for="" class="form-label">Phone:</label>
+        <input type="number" class="form-control" name="phone"value="{{employee.phone}}">
+        <button class="btn btn-success d-flex align-items-center">Update</button>
+    </form>
+    
+</body>
+</html>
